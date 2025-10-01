@@ -16,7 +16,7 @@ const Sidebar = () => {
   };
   return (
     <div className='w-full flex flex-col gap-2 my-3 pe-3'>
-      <CurdButton linkTo="/" name="Dashboard" />
+      <CurdButton linkTo="/nutracare_admin/" name="Dashboard" />
       <SearchInput value={searchTerm} onChange={handleSearchChange} />
       {/* <input type="text" placeholder='Search' className='w-full px-3 py-2 rounded border-1 border-[#006D95]' /> */}
       <CurdButton linkTo="/nutracare_admin/newCenterAdd" name="Add New Center" />
