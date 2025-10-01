@@ -29,7 +29,7 @@ const AllCenters = () => {
   
 
   const handleClick = () => {
-    navigate('/singleCenter');
+    navigate('/nutracare_admin/singleCenter');
   };
 
   return (

@@ -18,16 +18,16 @@ function App() {
 
   return (
     <Routes>
-      <Route path='/' element={<HomePage />} />
-      <Route path="/home" element={<Home />} />
-      <Route path="/allCenters" element={<AllCenters />} />
-      <Route path="/allProfessionals" element={<AllProfessionals />} />
-      <Route path="/allBlogs" element={<AllBlogs />} />
-      <Route path="/allSuccessStories" element={<AllSuccessStories />} />
-      <Route path="/singleCenter" element={<SingleCenter />} />
-      <Route path="/singleProfessional" element={<SingleProfessional />} />
-      <Route path="/newCenterAdd" element={<NewCenterAdd />} />
-      <Route path="/newProfessionalAdd" element={<NewProfessionalAdd />} />
+      <Route path='/nutracare_admin' element={<HomePage />} />
+      <Route path="/nutracare_admin/home" element={<Home />} />
+      <Route path="/nutracare_admin/allCenters" element={<AllCenters />} />
+      <Route path="/nutracare_admin/allProfessionals" element={<AllProfessionals />} />
+      <Route path="/nutracare_admin/allBlogs" element={<AllBlogs />} />
+      <Route path="/nutracare_admin/allSuccessStories" element={<AllSuccessStories />} />
+      <Route path="/nutracare_admin/singleCenter" element={<SingleCenter />} />
+      <Route path="/nutracare_admin/singleProfessional" element={<SingleProfessional />} />
+      <Route path="/nutracare_admin/newCenterAdd" element={<NewCenterAdd />} />
+      <Route path="/nutracare_admin/newProfessionalAdd" element={<NewProfessionalAdd />} />
     </Routes>
   )
 }

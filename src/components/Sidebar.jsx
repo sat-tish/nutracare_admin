@@ -19,10 +19,10 @@ const Sidebar = () => {
       <CurdButton linkTo="/" name="Dashboard" />
       <SearchInput value={searchTerm} onChange={handleSearchChange} />
       {/* <input type="text" placeholder='Search' className='w-full px-3 py-2 rounded border-1 border-[#006D95]' /> */}
-      <CurdButton linkTo="/newCenterAdd" name="Add New Center" />
-      <CurdButton linkTo="/newProfessionalAdd" name="Add New Professionals" />
-      <CurdButton linkTo="/newProfessionalAdd" name="Add New Blog" />
-      <CurdButton linkTo="/newProfessionalAdd" name="Add New Success Story" />
+      <CurdButton linkTo="/nutracare_admin/newCenterAdd" name="Add New Center" />
+      <CurdButton linkTo="/nutracare_admin/newProfessionalAdd" name="Add New Professionals" />
+      <CurdButton linkTo="/nutracare_admin/newProfessionalAdd" name="Add New Blog" />
+      <CurdButton linkTo="/nutracare_admin/newProfessionalAdd" name="Add New Success Story" />
          <button
             onClick={() => dispatch(logout())}
             className="bg-[#006D95] text-white py-2 px-4 rounded-md"

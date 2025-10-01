@@ -27,7 +27,7 @@ const AllProfessionals = () => {
     });
 
     const handleClick = () => {
-    navigate('/singleProfessional');
+    navigate('/nutracare_admin/singleProfessional');
   };
 
   return (
